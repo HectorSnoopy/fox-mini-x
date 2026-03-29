@@ -1,0 +1,46 @@
+{
+  "name": "fox-mini-x",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "轻量的状态管理：createStore、模块、getters、actions。",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "start": "node example.js",
+    "build": "tsup",
+    "prepublishOnly": "npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "changeset publish"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.7",
+    "tsup": "^8.5.0",
+    "typescript": "^6.0.2",
+    "vitest": "^3.2.4"
+  },
+  "directories": {
+    "test": "test"
+  },
+  "keywords": [
+    "x",
+    "store",
+    "state",
+    "flux"
+  ],
+  "author": "",
+  "license": "ISC"
+}
